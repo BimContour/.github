@@ -1,70 +1,70 @@
-<img src="./logo.svg" width="72" height="72" alt="Логотип BimContour">
+<img src="./logo.svg" width="72" height="72" alt="BimContour logo">
 
 # BimContour
 
-Открытые инструменты для Autodesk Revit и локальной BIM-аналитики: от плагинов и выгрузки модели до отчётов, 3D-просмотра и MCP-доступа для ИИ-агентов.
+Open-source tools for Autodesk Revit and local BIM analytics: from Revit plugins and model export to reports, 3D review, and MCP access for AI agents.
 
-**Все проекты организации, их связи и подробные веб-обзоры собраны на [bimcontour.github.io](https://bimcontour.github.io/).** Английская версия портала — [bimcontour.github.io/en](https://bimcontour.github.io/en/).
+**Explore all eight engineering projects, how they connect, and their detailed web reviews in [English](https://bimcontour.github.io/en/) or [Russian](https://bimcontour.github.io/).**
 
-## BIM-аналитика
+## BIM analytics
 
 ### BimContour BI
 
-Локальный сервис BIM-отчётности: загружает модели из Tangl Cloud или BimContour Storage в SQLite, считает объёмы по настраиваемым позициям, строит матрицы и детальные листы, а также связывает строки отчёта с 3D-элементами. Публичная версия использует синтетические демо-данные.
+Local BIM reporting service: loads models from Tangl Cloud or BimContour Storage into SQLite, calculates quantities by configurable report items, builds quantity matrices and detail sheets, and links report rows to 3D elements. The public release uses a synthetic demo dataset.
 
-[Исходный код](https://github.com/BimContour/bimcontour-bi) · [Веб-обзор](https://bimcontour.github.io/projects/bimcontour-bi/) · [Сайт проекта](https://bimcontour.github.io/bimcontour-bi/)
+[Source code](https://github.com/BimContour/bimcontour-bi) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-bi/) · [Project website](https://bimcontour.github.io/bimcontour-bi/)
 
 ### BimContour Exporter
 
-Открытый add-in для Revit: публикует видимые элементы активного вида, параметры экземпляров и типов, материалы, количественные показатели и геометрию в BimContour Storage. Модель Revit при выгрузке не изменяется.
+Open Revit add-in that publishes visible elements from the active view, instance and type parameters, materials, built-in quantities, and geometry to BimContour Storage. It reads the Revit document without modifying it.
 
-[Исходный код](https://github.com/BimContour/revit-data-exporter) · [Веб-обзор](https://bimcontour.github.io/projects/revit-data-exporter/)
+[Source code](https://github.com/BimContour/revit-data-exporter) · [Web review](https://bimcontour.github.io/en/projects/revit-data-exporter/)
 
 ### BimContour Storage
 
-Локальное версионируемое хранилище выгрузок Revit и REST API. Принимает данные от Exporter, хранит неизменяемые версии моделей в SQLite и отдаёт строки, параметры и геометрию для BI и Viewer.
+Local versioned data store and REST API for Revit exports. It accepts uploads from Exporter, keeps immutable model versions in SQLite, and serves rows, parameters, and geometry to BI and Viewer.
 
-[Исходный код](https://github.com/BimContour/bimcontour-storage) · [Веб-обзор](https://bimcontour.github.io/projects/bimcontour-storage/)
+[Source code](https://github.com/BimContour/bimcontour-storage) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-storage/)
 
 ### BI Platform
 
-Общее серверное и Vue-ядро линейки BimContour BI. Продукт подключает платформу как `platform` submodule, добавляет адаптеры источников и UI-профиль, а `node platform/build.mjs` собирает готовое приложение.
+Shared server and Vue core for the BimContour BI product line. A product pins the platform as the `platform` submodule, supplies its own data-source adapters and UI profile, and `node platform/build.mjs` composes the runnable application.
 
-[Исходный код](https://github.com/BimContour/bi-platform) · [Веб-обзор](https://bimcontour.github.io/projects/bi-platform/)
+[Source code](https://github.com/BimContour/bi-platform) · [Web review](https://bimcontour.github.io/en/projects/bi-platform/)
 
-## Revit-разработка
+## Revit development
 
 ### BimContour Revit Plugins
 
-Производственные плагины для Autodesk Revit 2022–2027 и общий установщик. В публичном каталоге — 18 инструментов: классификация и спецификации, работа с параметрами, проверка модели, ТЭП, сопровождение модели и моделирование. Последний релиз — [v1.0.2](https://github.com/BimContour/bimcontour-revit-plugins/releases/latest).
+Production plugins for Autodesk Revit 2022–2027 with one shared installer. The public catalogue presents 18 tools across classification and schedules, parameters, model validation, technical and economic indicators, model care, and modelling. The latest release is [v1.0.2](https://github.com/BimContour/bimcontour-revit-plugins/releases/latest).
 
-[Исходный код](https://github.com/BimContour/bimcontour-revit-plugins) · [Веб-обзор](https://bimcontour.github.io/projects/bimcontour-revit-plugins/) · [Каталог плагинов](https://bimcontour.github.io/bimcontour-site/)
+[Source code](https://github.com/BimContour/bimcontour-revit-plugins) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-revit-plugins/) · [Plugin catalogue](https://bimcontour.github.io/bimcontour-site/)
 
 ### BimContour Revit Template
 
-Стартовая платформа для собственных плагинов Autodesk Revit 2022–2027: host, общая лента и окна, Debug hot reload, настройки ленты, Sample-модуль и встроенный MCP-мост. Производственный репозиторий плагинов подключает шаблон как `template` submodule.
+Starter platform for custom Autodesk Revit 2022–2027 plugins: host, shared ribbon and windows, Debug hot reload, ribbon settings, a Sample module, and the built-in MCP bridge. The production plugins repository includes the template as the `template` submodule.
 
-[Исходный код](https://github.com/BimContour/bimcontour-revit-template) · [Веб-обзор](https://bimcontour.github.io/projects/bimcontour-revit-template/)
+[Source code](https://github.com/BimContour/bimcontour-revit-template) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-revit-template/)
 
 ### BimContour MCP
 
-MCP-мост между ИИ-клиентом и активной моделью Revit: локальный TCP-мост только на loopback и stdio-сервер для Claude Desktop, Claude Code, Cline и других клиентов. Агент может читать модель, вызывать навыки плагинов и 101 инструмент ядра `revit_*`.
+MCP bridge between an AI client and the active Revit model: a loopback-only local TCP bridge plus a stdio server for Claude Desktop, Claude Code, Cline, and other clients. The agent can read the model, invoke plugin skills, and use 101 tools of the `revit_*` command core.
 
-Проект входит в состав Revit Template: исходники находятся в `src/BimContour.Revit.Mcp`, `.Mcp.Core` и `.Mcp.Server`. Перед подключением ИИ проверьте вкладку «Команды»: документированный профиль по умолчанию «Режим силы» разрешает изменять модель и выполнять C#-код через `send_code`.
+MCP is part of Revit Template: its sources live in `src/BimContour.Revit.Mcp`, `.Mcp.Core`, and `.Mcp.Server`. Before connecting an AI client, review the Commands tab: the documented default “Power mode” allows model changes and C# execution through `send_code`.
 
-[Исходный код](https://github.com/BimContour/bimcontour-revit-template/tree/main/src/BimContour.Revit.Mcp) · [Веб-обзор](https://bimcontour.github.io/projects/mcp/)
+[Source code](https://github.com/BimContour/bimcontour-revit-template/tree/main/src/BimContour.Revit.Mcp) · [Web review](https://bimcontour.github.io/en/projects/mcp/)
 
-## 3D-просмотр
+## 3D viewing
 
 ### BimContour Viewer 3D
 
-Открытый Vue 3 и Three.js просмотрщик BIM-геометрии из BimContour Storage. Поддерживает меши и ограничивающие боксы, несколько версий в одной сцене, выбор элементов и двустороннюю синхронизацию с таблицами BI. Работает как самостоятельное демо и как встроенный компонент BI.
+Open Vue 3 and Three.js viewer for BIM geometry from BimContour Storage. It supports meshes and bounding boxes, multiple model versions in one scene, element selection, and two-way selection sync with BI tables. It runs as a standalone demo and as an embedded component in BI.
 
-[Исходный код](https://github.com/BimContour/bim-viewer) · [Веб-обзор](https://bimcontour.github.io/projects/bim-viewer/)
+[Source code](https://github.com/BimContour/bim-viewer) · [Web review](https://bimcontour.github.io/en/projects/bim-viewer/)
 
-## Как связаны проекты
+## How the projects connect
 
-- **Данные:** Revit → Exporter → Storage → BI и Viewer 3D. BI также может брать данные из Tangl Cloud, а Viewer встроен в BI и работает отдельно.
-- **Разработка:** Revit Template → Revit Plugins и MCP; BI Platform → BimContour BI.
+- **Data:** Revit → Exporter → Storage → BI and Viewer 3D. BI can also read data from Tangl Cloud; Viewer is embedded in BI and also runs standalone.
+- **Development:** Revit Template → Revit Plugins and MCP; BI Platform → BimContour BI.
 
-Исходный код проектов распространяется под лицензией MIT. Инструкции по запуску, участию и безопасности — в README соответствующего репозитория.
+The source code is released under the MIT licence. See each repository’s README for setup, contribution, and security guidance.
