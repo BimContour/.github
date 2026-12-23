@@ -62,18 +62,9 @@ MCP-мост между ИИ-клиентом и активной моделью
 
 [Исходный код](https://github.com/BimContour/bim-viewer) · [Веб-обзор](https://bimcontour.github.io/projects/bim-viewer/)
 
-## Веб-экосистема
-
-### Сайт-каталог плагинов
-
-Публичный статический сайт на Astro 7 с каталогом 18 открытых плагинов для Revit на русском и английском языках. Страницы инструментов, ссылки на релизы, контакты разработчика; без backend и пользовательских данных.
-
-[Исходный код](https://github.com/BimContour/bimcontour-site) · [Веб-обзор](https://bimcontour.github.io/projects/bimcontour-site/) · [Открыть сайт](https://bimcontour.github.io/bimcontour-site/)
-
 ## Как связаны проекты
 
 - **Данные:** Revit → Exporter → Storage → BI и Viewer 3D. BI также может брать данные из Tangl Cloud, а Viewer встроен в BI и работает отдельно.
 - **Разработка:** Revit Template → Revit Plugins и MCP; BI Platform → BimContour BI.
-- **Вход для пользователей:** сайт-каталог ведёт к описаниям плагинов и установщику, а [портал организации](https://bimcontour.github.io/) — ко всем проектам и их веб-обзорам.
 
 Исходный код проектов распространяется под лицензией MIT. Инструкции по запуску, участию и безопасности — в README соответствующего репозитория.
