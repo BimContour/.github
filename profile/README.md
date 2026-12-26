@@ -12,7 +12,7 @@ Open-source tools for Autodesk Revit and local BIM analytics: from Revit plugins
 
 Local BIM reporting service: loads models from Tangl Cloud or BimContour Storage into SQLite, calculates quantities by configurable report items, builds quantity matrices and detail sheets, and links report rows to 3D elements. The public release uses a synthetic demo dataset.
 
-[Source code](https://github.com/BimContour/bimcontour-bi) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-bi/) · [Project website](https://bimcontour.github.io/bimcontour-bi/)
+[Source code](https://github.com/BimContour/bimcontour-bi) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-bi/)
 
 ### BimContour Exporter
 
