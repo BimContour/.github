@@ -18,7 +18,7 @@ Local BIM reporting service: loads models from Tangl Cloud or BimContour Storage
 
 Open Revit add-in that publishes visible elements from the active view, instance and type parameters, materials, built-in quantities, and geometry to BimContour Storage. It reads the Revit document without modifying it.
 
-[Source code](https://github.com/BimContour/revit-data-exporter) · [Web review](https://bimcontour.github.io/en/projects/revit-data-exporter/)
+[Source code](https://github.com/BimContour/bimcontour-exporter) · [Web review](https://bimcontour.github.io/en/projects/revit-data-exporter/)
 
 ### BimContour Storage
 
@@ -30,13 +30,13 @@ Local versioned data store and REST API for Revit exports. It accepts uploads fr
 
 Shared server and Vue core for the BimContour BI product line. A product pins the platform as the `platform` submodule, supplies its own data-source adapters and UI profile, and `node platform/build.mjs` composes the runnable application.
 
-[Source code](https://github.com/BimContour/bi-platform) · [Web review](https://bimcontour.github.io/en/projects/bi-platform/)
+[Source code](https://github.com/BimContour/bimcontour-bi-platform) · [Web review](https://bimcontour.github.io/en/projects/bi-platform/)
 
 ## Revit development
 
 ### BimContour Revit Plugins
 
-Production plugins for Autodesk Revit 2022–2027 with one shared installer. The public catalogue presents 18 tools across classification and schedules, parameters, model validation, technical and economic indicators, model care, and modelling. The latest release is [v1.0.2](https://github.com/BimContour/bimcontour-revit-plugins/releases/latest).
+Production plugins for Autodesk Revit 2022–2027 with one shared installer. The public catalogue presents 18 tools across classification and schedules, parameters, model validation, technical and economic indicators, model care, and modelling. The latest release is [v1.0.3](https://github.com/BimContour/bimcontour-revit-plugins/releases/latest).
 
 [Source code](https://github.com/BimContour/bimcontour-revit-plugins) · [Web review](https://bimcontour.github.io/en/projects/bimcontour-revit-plugins/) · [Plugin catalogue](https://bimcontour.github.io/bimcontour-site/)
 
@@ -60,7 +60,7 @@ MCP is part of Revit Template: its sources live in `src/BimContour.Revit.Mcp`, `
 
 Open Vue 3 and Three.js viewer for BIM geometry from BimContour Storage. It supports meshes and bounding boxes, multiple model versions in one scene, element selection, and two-way selection sync with BI tables. It runs as a standalone demo and as an embedded component in BI.
 
-[Source code](https://github.com/BimContour/bim-viewer) · [Web review](https://bimcontour.github.io/en/projects/bim-viewer/)
+[Source code](https://github.com/BimContour/bimcontour-viewer) · [Web review](https://bimcontour.github.io/en/projects/bim-viewer/)
 
 ## How the projects connect
 
